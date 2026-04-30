@@ -1,0 +1,7 @@
+{
+  "rewrites": [
+    { "source": "/nwpa", "destination": "/nwpa-quiz.html" },
+    { "source": "/houston", "destination": "/houston-quiz.html" },
+    { "source": "/", "destination": "/index.html" }
+  ]
+}
